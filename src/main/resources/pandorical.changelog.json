@@ -3,6 +3,9 @@
     "Pull the enchantments off an item and into a book, at a lectern. Server-side only: a vanilla lectern and a vanilla book hand back a vanilla enchanted book, so players need nothing installed."
   ],
   "versions": {
+    "1.1.6": [
+      "A mod menu icon: an enchanted diamond sword giving its glint up to the open book on a lectern, enchanting glyphs arcing between them."
+    ],
     "1.1.5": [
       "Describes itself in one short line of what it adds."
     ],
