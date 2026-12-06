@@ -3,6 +3,9 @@
     "Pull the enchantments off an item and into a book, at a lectern. Server-side only: a vanilla lectern and a vanilla book hand back a vanilla enchanted book, so players need nothing installed."
   ],
   "versions": {
+    "1.1.7": [
+      "Builds against Fabric API 0.168.0 and Loader 0.20.1, the suite's pin."
+    ],
     "1.1.6": [
       "A mod menu icon: an enchanted diamond sword giving its glint up to the open book on a lectern, enchanting glyphs arcing between them."
     ],
