@@ -3,6 +3,9 @@
     "Pull the enchantments off an item and into a book, at a lectern. Server-side only: a vanilla lectern and a vanilla book hand back a vanilla enchanted book, so players need nothing installed."
   ],
   "versions": {
+    "1.1.9": [
+      "Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."
+    ],
     "1.1.8": [
       "The demo's guide is Librarian as a villager, where npcd is installed."
     ],
