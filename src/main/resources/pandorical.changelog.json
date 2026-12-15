@@ -9,13 +9,13 @@
       "Runs on Minecraft 26.4."
     ],
     "1.1.8": [
-      "The demo's guide is Librarian as a villager, where npcd is installed."
+      "Librarian, a villager, meets you in its demo."
     ],
     "1.1.4": [
       "Reading an item at an empty lectern is no longer stuck on cooldown after switching to another world."
     ],
     "1.1.3": [
-      "A demo to play in PvP Dimensions' onboarding."
+      "A short demo to play, from Play demo on its page in the mod menu."
     ],
     "1.1.0": [
       "Split an enchanted book at a lectern: hold a book with several enchantments against a blank book and the top one comes off onto a book of its own.",
