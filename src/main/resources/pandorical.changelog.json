@@ -6,28 +6,19 @@
   "group": "Storage and crafting",
   "versions": {
     "1.1.9": [
-      "Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."
+      "Runs on Minecraft 26.4."
     ],
     "1.1.8": [
       "The demo's guide is Librarian as a villager, where npcd is installed."
     ],
-    "1.1.7": [
-      "Builds against Fabric API 0.168.0 and Loader 0.20.1, the suite's pin."
-    ],
     "1.1.6": [
       "A mod menu icon: an enchanted diamond sword giving its glint up to the open book on a lectern, enchanting glyphs arcing between them."
-    ],
-    "1.1.5": [
-      "Describes itself in one short line of what it adds."
     ],
     "1.1.4": [
       "Reading an item at an empty lectern is no longer stuck on cooldown after switching to another world."
     ],
     "1.1.3": [
       "A demo to play in PvP Dimensions' onboarding."
-    ],
-    "1.1.2": [
-      "Drop changelog notes for changes nothing in the game shows."
     ],
     "1.1.0": [
       "Split an enchanted book at a lectern: hold a book with several enchantments against a blank book and the top one comes off onto a book of its own.",
