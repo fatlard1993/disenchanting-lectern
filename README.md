@@ -2,7 +2,7 @@
 
 Pull the enchantments off an item and into a book, at a lectern.
 
-Server-side only. No new block, no new item, no screen - a vanilla lectern holding a vanilla book hands back a vanilla enchanted book, so players need nothing installed.
+No new block, no new item, no screen: a vanilla lectern and a blank book.
 
 ## How
 
@@ -49,10 +49,16 @@ Each enchantment gets the facts the game knows - how near the ceiling the level 
 
 The cost is a book and quill - a workbench price rather than an altar one. No levels.
 
-## Development
+## For server owners
+
+### Installing
+
+Server-side only: a vanilla lectern holding a vanilla book hands back a vanilla enchanted book, so players need nothing installed. Singleplayer works too.
+
+### Development
 
 Installing, and writing a description for an enchantment of your own, are in [DEVELOPMENT.md](DEVELOPMENT.md).
 
-## License
+### License
 
 MIT, see [LICENSE](LICENSE).
