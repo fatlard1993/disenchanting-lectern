@@ -11,7 +11,7 @@ No new block, no new item, no screen: a vanilla lectern and a blank book.
 
 The item comes back clean in your hand, an enchanted book carrying its enchantments pops off the lectern, and the blank book is spent making it.
 
-This is the step vanilla is missing between the grindstone and the anvil. The grindstone takes enchantments off and destroys them; the anvil puts books on. There is no way to get one back *off* an item you would rather not keep - so a good enchantment on the wrong tool is stuck there.
+This is the step vanilla is missing between the grindstone and the anvil. The grindstone takes enchantments off and destroys them; the anvil puts books on. There is no way to get one back *off* an item you would rather not keep, so a good enchantment on the wrong tool is stuck there.
 
 ## Splitting a book
 
@@ -21,7 +21,7 @@ A book carrying a **curse** does not split. Splitting would let Mending walk awa
 
 ## Reading enchantments
 
-Right-click an **empty** lectern holding an enchanted item or an enchanted book, and it prints what is on it to your chat. Nothing is consumed and nothing changes - a lectern is where you read things.
+Right-click an **empty** lectern holding an enchanted item or an enchanted book, and it prints what is on it to your chat. Nothing is consumed and nothing changes: a lectern is where you read things.
 
 ```
 Diamond Pickaxe
@@ -33,7 +33,7 @@ Diamond Pickaxe
       The item disappears when you die.
 ```
 
-Each enchantment gets the facts the game knows - how near the ceiling the level is, what it refuses to sit beside, whether it is treasure or a curse - and then a line of plain English saying what it actually does.
+Each enchantment gets the facts the game knows (how near the ceiling the level is, what it refuses to sit beside, whether it is treasure or a curse), and then a line of plain English saying what it actually does.
 
 ## Details
 
@@ -47,7 +47,7 @@ Each enchantment gets the facts the game knows - how near the ceiling the level 
 
 **Everything moves at once.** All the item's enchantments go onto one book, rather than one at a time. Split the book afterwards to take them apart.
 
-The cost is a book and quill - a workbench price rather than an altar one. No levels.
+The cost is a book and quill: a workbench price rather than an altar one. No levels.
 
 ## For server owners
 
