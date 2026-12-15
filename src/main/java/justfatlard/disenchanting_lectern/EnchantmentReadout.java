@@ -107,7 +107,7 @@ public final class EnchantmentReadout {
 		if (holder.is(EnchantmentTags.CURSE)) {
 			notes.add(Component.literal("a curse, and stays put").withStyle(ChatFormatting.RED));
 		} else if (holder.is(EnchantmentTags.TREASURE)) {
-			notes.add(Component.literal("treasure - not from a table")
+			notes.add(Component.literal("treasure, not from a table")
 				.withStyle(ChatFormatting.LIGHT_PURPLE));
 		}
 
