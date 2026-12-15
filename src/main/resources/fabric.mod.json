@@ -8,7 +8,8 @@
     "justfatlard"
   ],
   "contact": {
-    "sources": "https://github.com/fatlard1993/disenchanting-lectern"
+    "sources": "https://github.com/fatlard1993/disenchanting-lectern",
+    "issues": "https://github.com/fatlard1993/disenchanting-lectern/issues"
   },
   "license": "MIT",
   "icon": "assets/disenchanting-lectern-justfatlard/icon.png",
