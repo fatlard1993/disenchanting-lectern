@@ -1,5 +1,7 @@
 # Disenchanting Lectern
 
+<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/disenchanting-lectern"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Listed on ender index" height="20"></a>
+
 Pull the enchantments off an item and into a book, at a lectern.
 
 No new block, no new item, no screen: a vanilla lectern and a blank book.
