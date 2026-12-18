@@ -55,7 +55,7 @@ The cost is a book and quill: a workbench price rather than an altar one. No lev
 
 ### Installing
 
-Server-side only: a vanilla lectern holding a vanilla book hands back a vanilla enchanted book, so players need nothing installed. Singleplayer works too.
+Server-side only, with [Fabric API](https://modrinth.com/mod/fabric-api): a vanilla lectern holding a vanilla book hands back a vanilla enchanted book, so players need nothing installed. Singleplayer works too.
 
 ### Development
 
