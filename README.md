@@ -4,6 +4,8 @@
 
 Pull the enchantments off an item and into a book, at a lectern.
 
+![A lectern holding an open blank book in front of a wall of bookshelves, with an enchanted book and a plain diamond pickaxe in item frames on the shelves behind it](screenshots/lectern.jpg)
+
 No new block, no new item, no screen: a vanilla lectern and a blank book.
 
 ## How

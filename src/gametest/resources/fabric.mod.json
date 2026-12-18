@@ -9,7 +9,8 @@
 	"entrypoints": {
 		"fabric-client-gametest": [
 			"justfatlard.disenchanting_lectern.gametest.SmokeTest",
-			"justfatlard.disenchanting_lectern.gametest.BooksSplit"
+			"justfatlard.disenchanting_lectern.gametest.BooksSplit",
+			"justfatlard.disenchanting_lectern.gametest.Showcase"
 		]
 	},
 	"depends": {
