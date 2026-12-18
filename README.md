@@ -1,6 +1,6 @@
 # Disenchanting Lectern
 
-<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/disenchanting-lectern"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Listed on ender index" height="20"></a>
+<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/disenchanting-lectern"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Get it on ender index"></a>
 
 Pull the enchantments off an item and into a book, at a lectern.
 
